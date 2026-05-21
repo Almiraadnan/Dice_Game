@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Battle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-card">
+        <div class="header">
+            <h1 class="title">Dice Battle</h1>
+            <p class="subtitle">Roll. Compete. Win the Battle!</p>
+        </div>
+ 
+        <div class="round-counter" id="roundCounter">Round: 0 / 10</div>
+
+        <div class="battleground">
+            <div class="player-box you">
+                <div class="player-label">You</div>
+                <div class="dice" id="playerDice">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+                <div class="score-title">Current</div>
+                <div class="current-roll" id="playerCurrent">-</div>
+                <div class="total-score-badge" id="playerTotal">0</div>
+            </div>
+
+            <div class="vs-divider">VS</div>
+
+            <div class="player-box computer">
+                <div class="player-label">Computer</div>
+                <div class="dice" id="computerDice">
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                    <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                </div>
+                <div class="score-title">Current</div>
+                <div class="current-roll" id="computerCurrent">-</div>
+                <div class="total-score-badge" id="computerTotal">0</div>
+            </div>
+        </div>
+       <button class="roll-btn" id="rollBtn">
+            🎲 Roll Dice
+        </button>
+    </div>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modalBox">
+            <h2 class="modal-winner-title" id="winnerTitle">YOU WIN!</h2>
+            <p class="modal-summary" id="winnerSummary">Final Score:<br> You: 45 | Computer: 38</p>
+            <button class="restart-btn" onclick="resetGame()">Play Again</button>
+        </div>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>
